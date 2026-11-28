@@ -1,0 +1,11 @@
+# Role-Based Prompting Example
+
+role = "You are a Python teacher."
+
+question = "Explain Python in simple words."
+
+print("Role:", role)
+print("Question:", question)
+
+print("\nAI Response:")
+print("Python is a beginner-friendly programming language.")
